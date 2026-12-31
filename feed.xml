@@ -14,7 +14,7 @@
     <itunes:owner>
       <itunes:name>Sandie</itunes:name>
     </itunes:owner>
-    <lastBuildDate>Thu, 31 Dec 2026 17:25:19 </lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 17:32:33 </lastBuildDate>
     <generator>PodcastDrive</generator>
     <item>
       <title><![CDATA[193: 对话妙动杨硕：机器人工程师也可以很浪漫]]></title>
@@ -299,10 +299,10 @@
     <item>
       <title><![CDATA[Cooking for other cooks (Changelog Interviews #696)]]></title>
       <description><![CDATA[Building dev tools is like cooking for other cooks. It better be good. This week I'm talking with my friend Lucas da Costa, an engineer at Resend and co-founder of Briefer, which Resend acquired. Lucas would take any excuse to write code instead of selling Briefer, and he says all that selling actually made him a better engineer. We cover why he still fixes small bugs by hand, the sixty percent of the work that isn't writing code, Resend's headless dashboard for agents, why complexity got too cheap, and his ten laws of project management.]]></description>
-      <link>https://op3.dev/e/https://pscrb.fm/rss/p/https://cdn.changelog.com/uploads/podcast/696/the-changelog-696.mp3</link>
+      <link>https://cdn.changelog.com/uploads/podcast/696/the-changelog-696.mp3</link>
       <guid isPermaLink="false">8167845c7ee7609bcff784b8f51d6016</guid>
       <pubDate>Thu, 17 Dec 2026 20:00:00 +0000</pubDate>
-      <enclosure url="https://op3.dev/e/https://pscrb.fm/rss/p/https://cdn.changelog.com/uploads/podcast/696/the-changelog-696.mp3" length="149978887" type="audio/mpeg"/>
+      <enclosure url="https://cdn.changelog.com/uploads/podcast/696/the-changelog-696.mp3" length="149978887" type="audio/mpeg"/>
       <itunes:duration>6242</itunes:duration>
       <itunes:episode>0</itunes:episode>
       <itunes:author>Practical AI</itunes:author>
@@ -312,10 +312,10 @@
     <item>
       <title><![CDATA[Let Detail sweat the details (Changelog Interviews #695)]]></title>
       <description><![CDATA[It's fun to vibe code. It's not fun to vibe debug. This week I'm talking with Dan Robinson, founder of Detail and former CTO of Heap, about the part that comes after: the bugs. Detail grinds on your codebase every night and sends you fixes for the bugs you'll actually care about. We cover the three years of ideas that didn't land before an accidental bug finder became the product, why picking bugs is more like Netflix than Claude Code, running on open models and the cheapest compute on the planet, and why Dan says most of his ideas were stupid.]]></description>
-      <link>https://op3.dev/e/https://pscrb.fm/rss/p/https://cdn.changelog.com/uploads/podcast/695/the-changelog-695.mp3</link>
+      <link>https://cdn.changelog.com/uploads/podcast/695/the-changelog-695.mp3</link>
       <guid isPermaLink="false">93d4a5673943448ed1469d03b6196a52</guid>
       <pubDate>Tue, 15 Dec 2026 21:00:00 +0000</pubDate>
-      <enclosure url="https://op3.dev/e/https://pscrb.fm/rss/p/https://cdn.changelog.com/uploads/podcast/695/the-changelog-695.mp3" length="216325326" type="audio/mpeg"/>
+      <enclosure url="https://cdn.changelog.com/uploads/podcast/695/the-changelog-695.mp3" length="216325326" type="audio/mpeg"/>
       <itunes:duration>9007</itunes:duration>
       <itunes:episode>1</itunes:episode>
       <itunes:author>Practical AI</itunes:author>
@@ -325,10 +325,10 @@
     <item>
       <title><![CDATA[My wife made me build this (Changelog Interviews #694)]]></title>
       <description><![CDATA[John Nunemaker's wife asked for a better sign-up tool at a cat cafe. He typed what she needed into his phone, and by the time they got home, it worked. My friend John is back. He runs almost everything through Codex now, even being on call from his phone. We get into why AI multiplies the taste you already have, why I think context is the new UI, and why secrets should work like leases. John tells me about a review loop that ran for six hours and wrote two thousand extra lines of code, and why clear is kind, to agents and people alike.]]></description>
-      <link>https://op3.dev/e/https://pscrb.fm/rss/p/https://cdn.changelog.com/uploads/podcast/694/the-changelog-694.mp3</link>
+      <link>https://cdn.changelog.com/uploads/podcast/694/the-changelog-694.mp3</link>
       <guid isPermaLink="false">7d84267447ff76d25db52d260d52fdbd</guid>
       <pubDate>Thu, 03 Dec 2026 20:00:00 +0000</pubDate>
-      <enclosure url="https://op3.dev/e/https://pscrb.fm/rss/p/https://cdn.changelog.com/uploads/podcast/694/the-changelog-694.mp3" length="201267136" type="audio/mpeg"/>
+      <enclosure url="https://cdn.changelog.com/uploads/podcast/694/the-changelog-694.mp3" length="201267136" type="audio/mpeg"/>
       <itunes:duration>8379</itunes:duration>
       <itunes:episode>2</itunes:episode>
       <itunes:author>Practical AI</itunes:author>
