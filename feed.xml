@@ -14,7 +14,7 @@
     <itunes:owner>
       <itunes:name>Sandie</itunes:name>
     </itunes:owner>
-    <lastBuildDate>Fri, 01 Jan 2027 11:33:12 </lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 11:37:00 </lastBuildDate>
     <generator>PodcastDrive</generator>
     <item>
       <title><![CDATA[193: 对话妙动杨硕：机器人工程师也可以很浪漫]]></title>
@@ -142,7 +142,7 @@
       <link>https://traffic.megaphone.fm/PDP9010028082.mp3</link>
       <guid isPermaLink="false">9b92409e0ff7a6d9862b0e26a67ddd35</guid>
       <pubDate>Tue, 22 Dec 2026 11:00:00 -0000</pubDate>
-      <enclosure url="https://traffic.megaphone.fm/PDP9010028082.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://traffic.megaphone.fm/PDP9010028082.mp3" length="47180462" type="audio/mpeg"/>
       <itunes:duration>2356</itunes:duration>
       <itunes:episode>192</itunes:episode>
       <itunes:season>1</itunes:season>
@@ -156,7 +156,7 @@
       <link>https://traffic.megaphone.fm/PDP3056685044.mp3</link>
       <guid isPermaLink="false">cbf099428bda7caffd5d841e60864f87</guid>
       <pubDate>Thu, 17 Dec 2026 11:00:00 -0000</pubDate>
-      <enclosure url="https://traffic.megaphone.fm/PDP3056685044.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://traffic.megaphone.fm/PDP3056685044.mp3" length="33806474" type="audio/mpeg"/>
       <itunes:duration>1687</itunes:duration>
       <itunes:episode>191</itunes:episode>
       <itunes:author>No Priors</itunes:author>
@@ -169,7 +169,7 @@
       <link>https://traffic.megaphone.fm/PDP6562642866.mp3</link>
       <guid isPermaLink="false">965b86226a19ce784f797da1495edf53</guid>
       <pubDate>Thu, 10 Dec 2026 11:00:00 -0000</pubDate>
-      <enclosure url="https://traffic.megaphone.fm/PDP6562642866.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://traffic.megaphone.fm/PDP6562642866.mp3" length="58293597" type="audio/mpeg"/>
       <itunes:duration>2911</itunes:duration>
       <itunes:episode>2</itunes:episode>
       <itunes:author>No Priors</itunes:author>
@@ -196,7 +196,7 @@
       <link>https://pdst.fm/e/mgln.ai/e/1113/pscrb.fm/rss/p/traffic.megaphone.fm/RINTP8508629310.mp3</link>
       <guid isPermaLink="false">3891ec28dd79f4ada8b0861acb5764b0</guid>
       <pubDate>Tue, 29 Dec 2026 10:04:52 -0000</pubDate>
-      <enclosure url="https://pdst.fm/e/mgln.ai/e/1113/pscrb.fm/rss/p/traffic.megaphone.fm/RINTP8508629310.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://pdst.fm/e/mgln.ai/e/1113/pscrb.fm/rss/p/traffic.megaphone.fm/RINTP8508629310.mp3" length="157904893" type="audio/mpeg"/>
       <itunes:duration>7951</itunes:duration>
       <itunes:episode>1</itunes:episode>
       <itunes:season>1</itunes:season>
@@ -210,7 +210,7 @@
       <link>https://pdst.fm/e/mgln.ai/e/1113/pscrb.fm/rss/p/traffic.megaphone.fm/RINTP5886362559.mp3</link>
       <guid isPermaLink="false">65297d238e6f13ad4321aa353145e87c</guid>
       <pubDate>Thu, 24 Dec 2026 19:08:34 -0000</pubDate>
-      <enclosure url="https://pdst.fm/e/mgln.ai/e/1113/pscrb.fm/rss/p/traffic.megaphone.fm/RINTP5886362559.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://pdst.fm/e/mgln.ai/e/1113/pscrb.fm/rss/p/traffic.megaphone.fm/RINTP5886362559.mp3" length="133038979" type="audio/mpeg"/>
       <itunes:duration>6707</itunes:duration>
       <itunes:episode>2</itunes:episode>
       <itunes:season>1</itunes:season>
@@ -224,7 +224,7 @@
       <link>https://pscrb.fm/rss/p/traffic.megaphone.fm/MLN3050583963.mp3</link>
       <guid isPermaLink="false">2987448fcabfba0c4f0b6653d07931dc</guid>
       <pubDate>Wed, 16 Dec 2026 15:28:00 -0000</pubDate>
-      <enclosure url="https://pscrb.fm/rss/p/traffic.megaphone.fm/MLN3050583963.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://pscrb.fm/rss/p/traffic.megaphone.fm/MLN3050583963.mp3" length="70962968" type="audio/mpeg"/>
       <itunes:duration>4396</itunes:duration>
       <itunes:episode>789</itunes:episode>
       <itunes:author>TWIML</itunes:author>
@@ -237,7 +237,7 @@
       <link>https://pscrb.fm/rss/p/traffic.megaphone.fm/MLN7229781978.mp3</link>
       <guid isPermaLink="false">7c68ece551cdeb7d40b5f8d8bd29756f</guid>
       <pubDate>Tue, 08 Dec 2026 22:54:00 -0000</pubDate>
-      <enclosure url="https://pscrb.fm/rss/p/traffic.megaphone.fm/MLN7229781978.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://pscrb.fm/rss/p/traffic.megaphone.fm/MLN7229781978.mp3" length="61332520" type="audio/mpeg"/>
       <itunes:duration>3813</itunes:duration>
       <itunes:episode>788</itunes:episode>
       <itunes:author>TWIML</itunes:author>
@@ -250,7 +250,7 @@
       <link>https://pscrb.fm/rss/p/traffic.megaphone.fm/MLN4932930557.mp3</link>
       <guid isPermaLink="false">10554e134e339c57adfdcd6b0ba8dfbf</guid>
       <pubDate>Tue, 01 Dec 2026 21:06:00 -0000</pubDate>
-      <enclosure url="https://pscrb.fm/rss/p/traffic.megaphone.fm/MLN4932930557.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://pscrb.fm/rss/p/traffic.megaphone.fm/MLN4932930557.mp3" length="59685187" type="audio/mpeg"/>
       <itunes:duration>3691</itunes:duration>
       <itunes:episode>787</itunes:episode>
       <itunes:author>TWIML</itunes:author>
@@ -263,7 +263,7 @@
       <link>https://pscrb.fm/rss/p/traffic.megaphone.fm/CPUAI4645919503.mp3</link>
       <guid isPermaLink="false">2bdd71a01103b95c947ba6509951939c</guid>
       <pubDate>Tue, 24 Nov 2026 10:00:00 -0000</pubDate>
-      <enclosure url="https://pscrb.fm/rss/p/traffic.megaphone.fm/CPUAI4645919503.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://pscrb.fm/rss/p/traffic.megaphone.fm/CPUAI4645919503.mp3" length="39555802" type="audio/mpeg"/>
       <itunes:duration>1838</itunes:duration>
       <itunes:episode>0</itunes:episode>
       <itunes:author>Training Data</itunes:author>
@@ -276,7 +276,7 @@
       <link>https://pscrb.fm/rss/p/traffic.megaphone.fm/CPUAI8366427179.mp3</link>
       <guid isPermaLink="false">85f397f36ce65cc9661a3845f2e68e10</guid>
       <pubDate>Thu, 05 Nov 2026 10:00:00 -0000</pubDate>
-      <enclosure url="https://pscrb.fm/rss/p/traffic.megaphone.fm/CPUAI8366427179.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://pscrb.fm/rss/p/traffic.megaphone.fm/CPUAI8366427179.mp3" length="76951024" type="audio/mpeg"/>
       <itunes:duration>1920</itunes:duration>
       <itunes:episode>1</itunes:episode>
       <itunes:author>Training Data</itunes:author>
@@ -289,7 +289,7 @@
       <link>https://pscrb.fm/rss/p/traffic.megaphone.fm/CPUAI2998612942.mp3</link>
       <guid isPermaLink="false">922769f7b83dea2433fc04e38824e931</guid>
       <pubDate>Wed, 28 Oct 2026 09:00:00 -0000</pubDate>
-      <enclosure url="https://pscrb.fm/rss/p/traffic.megaphone.fm/CPUAI2998612942.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://pscrb.fm/rss/p/traffic.megaphone.fm/CPUAI2998612942.mp3" length="106743793" type="audio/mpeg"/>
       <itunes:duration>2665</itunes:duration>
       <itunes:episode>2</itunes:episode>
       <itunes:author>Training Data</itunes:author>
